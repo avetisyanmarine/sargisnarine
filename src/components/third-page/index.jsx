@@ -36,7 +36,7 @@ export const ThirdPage = () => {
             uniqueMargin={100}
             line={true}
             ImageSrc={SvgCouple}
-            number={"17:30"}
+            number={"17:00"}
             bigText="ՀԱՐՍԱՆՅԱՑ ՀԱՆԴԻՍՈՒԹՅՈՒՆ"
             smallText="Արև Հանդիսությունների Սրահ"
           />
